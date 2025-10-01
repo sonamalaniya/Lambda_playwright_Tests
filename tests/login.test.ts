@@ -18,13 +18,6 @@ test("Login test demo",async () => {
     await page.click("input[value='Login']")
 
     await page.waitForTimeout(5000);
-    // Assertion: check if error message is visible---->
-    // const errorMessage = await page.textContent('.alert-danger'); 
-    //console.log("Error message is:", errorMessage);
-    //await expect(page.locator('.alert-danger')).toContainText("Warning");
-    // Assert that the error message contains expected text
-    // await expect(page.locator('.alert-danger')).toContainText("Warning");
-    // await browser.close();
 
     // const page1 = await context.newPage();
     // await page1.goto("https://ecommerce-playground.lambdatest.io/index.php?route=account/login")
